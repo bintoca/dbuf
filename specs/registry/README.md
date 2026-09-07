@@ -20,6 +20,7 @@ Subject to change until core semantics are settled
 - 27 - [IEEE_754_binary64](./IEEE_754_binary64.md)
 - 28 - [exponent_base2](./exponent_base2.md)
 - 29 - [sign](./sign.md)
+- 30 - [negative](./negative.md)
 - 65 - [error](./error.md)
 - 66 - [text](./text.md)
 - 67 - [bytes](./bytes.md)
