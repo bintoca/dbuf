@@ -36,6 +36,8 @@ No formal process yet. Say hi, use the github discussions and issues in this rep
 
 [lib repo](https://github.com/bintoca/lib) - prototyping of the packed encoding
 
+[rust repo](https://github.com/bintoca/dbuf-rs) - proof of concept implementation of DBUF basic and packed decoding
+
 [demo repo](https://github.com/bintoca/dbuf-demo-go) - proof of concept client/server implementation of DBUF protocol
 
 ## License
