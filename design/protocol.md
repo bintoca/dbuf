@@ -1,5 +1,7 @@
 # DBUF Protocol Design Decisions
 
+**Status:** experimental and not currently prioritized.
+
 
 
 ## Transport Layer
@@ -29,7 +31,7 @@ Direct integration with authentication, the most common reuse of header data is 
 
 ## Addressing
 
-DBUF addresses are just arrays of DBUF items. Registry symbols provide standardized elements within the array.
+DBUF addresses are just arrays of DBUF items. Symbols provide standardized elements within the array.
 
 In contrast to URLs, they don't need one defacto text representation, any way of conveying the DBUF basic data types can be used in user interfaces.
 
